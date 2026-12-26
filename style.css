@@ -321,6 +321,7 @@ section.block { padding: clamp(80px, 11vw, 150px) 0; }
   .phones::-webkit-scrollbar { display: none; }
   .phone, .phone:nth-child(n) { margin-top: 0; --tilt: 0deg; scroll-snap-align: center; width: 220px; }
 }
+@media (min-width: 861px) and (max-width: 1240px) { .bubble { left: auto; right: -24px; max-width: 150px; } }
 @media (max-width: 860px) {
   .hero { padding-top: 100px; }
   .hero-grid { grid-template-columns: 1fr; }
