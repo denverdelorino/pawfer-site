@@ -348,8 +348,8 @@ section.block { padding: clamp(80px, 11vw, 150px) 0; }
   .plan-plus ul, .plan-plus .fine { max-width: none; }
   .plan-plus .lot { position: relative; right: auto; bottom: auto; width: 60%; margin: 10px auto -40px; }
   .step .panel { aspect-ratio: 16 / 11; }
-  .step .panel .lot { width: auto; height: 92%; aspect-ratio: 1; }
-  .step .panel.wide .lot { width: 100%; height: auto; aspect-ratio: 3 / 2; margin-top: 4%; }
+  .step .panel .lot { position: absolute; inset: 4% 0; width: auto; height: auto; }
+  .step .panel.wide .lot { inset: 4% 0 0; width: auto; height: auto; margin-top: 0; }
   .hero .cta .pill-ghost { display: none; }
 }
 @media (max-width: 380px) {
